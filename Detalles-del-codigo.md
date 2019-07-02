@@ -4,7 +4,7 @@ El codigo del programa esta compuesto por dos archivos .c y uno .h que son codig
 
 ## "libreria.h"
 
-
+![](https://github.com/abelbague/SmartProgress/blob/master/wiki/libreria_h.PNG)
 
 En este archivo se usa el #define para introducir una serie de parametros (nº de rutinas, nº de ejercicios, etc) que hacen al codigo flexible. Por ejemplo, si modificamos el valor de NUM_RUT a 5 el programa se adapta perfectamente sin necesidad de hacer ningun otro cambio en este.
 
