@@ -21,3 +21,11 @@ En cuanto a funciones:
 **5. archivoUsuario** una vez el usuario ha completado el entrenamiento esta funcion recibe un vector de estructuras que contiene los resultados y los almacena en un file cuya ruta sigue este modelo: "Files/Progreso_usuarios/NOMBRE_USUARIOnombre_rutina.txt". Esto permite al usuario guardar los resultados del ultimo entrenamiento de cada una de las rutinas y se actualiza cada vez que se repite la misma rutina.
 
 **6. verificarUsuario** recibe el nombre del usuario que acaba de entrar al programa y determina si coincide con alguno de los ya registrados. Esto solo sirve para dar la opcion a los nuevos de leer un breve resumen del programa.
+
+## "codigo.c"
+
+El programa se encuentra estructurado de la siguiente forma:
+
+**1. Un do while()** que permite al usuario volver al menu de inicio una y otra vez hasta que se desee salir.
+**2. Un primer switch()** que te da a elegir entre acceder al area de entrenamientos, calcular tu IMC o salir del programa.
+\thola
