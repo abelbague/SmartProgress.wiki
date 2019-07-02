@@ -1,5 +1,7 @@
 El codigo del programa esta compuesto por dos archivos .c y uno .h que son codigo.c, libreria.c y libreria.h respectivamente.
 
+![](https://github.com/abelbague/SmartProgress/blob/master/wiki/Captura.PNG?raw=true)
+
 ## "libreria.h"
 
 
