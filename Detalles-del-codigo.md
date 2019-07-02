@@ -27,5 +27,7 @@ En cuanto a funciones:
 El programa se encuentra estructurado de la siguiente forma:
 
 **1. Un do while()** que permite al usuario volver al menu de inicio una y otra vez hasta que se desee salir.
-**2. Un primer switch()** que te da a elegir entre acceder al area de entrenamientos, calcular tu IMC o salir del programa.
-\thola
+
+**2. Un primer switch()** que te da a elegir entre acceder al area de entrenamientos (case 1), calcular tu IMC (case 2) o salir del programa (case 3).
+* case 1: Un segundo switch() te da la opcion de entrenar (case 1) o volver atras (case 2). Si eliges entrenar el programa muestra en pantalla las rutinas que hay disponibles. Una vez acabada la rutina te muestra en pantalla una tabla con los resultados. Estando dentro del entrenamiento puedes salir en cualquier momento siguiendo las indicaciones en pantalla gracias a un getch() y un if().
+* case 2: mediante las funciones pedirDatos, calculoIMC y tablaIMC puedes conocer tu Indice de Masa Corporal.
