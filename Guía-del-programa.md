@@ -1,0 +1,1 @@
+SmartProgress es una herramienta enfocada al deporte pensada para que sus usuarios tengan un lugar donde guardar sus progresos.
