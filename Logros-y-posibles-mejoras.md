@@ -1,0 +1,5 @@
+El principal logro ha sido reunir los conocimientos adquiridos a lo largo del curso junto con otros sacados de libros y otras fuentes para crear un programa de C practico y enfocado al día a día, que es capaz de recopilar gran cantidad de información y trabajar con ella de manera eficaz.
+
+La temática del programa es el deporte y en concreto enfocado al gimnasio (weightlifting y ejercicios con peso corporal) aunque también puede aplicarse a otras modalidades simplemente añadiendo otro tipo de rutinas.
+
+Como propuesta de mejora podría darse la opción al usuario de crear sus propias rutinas; que después de cada entrenamiento el usuario pueda comparar los resultados con los obtenidos el día anterior; que el usuario pueda visualizar en cualquier momento los resultados de los entrenamientos de otros dias desde la consola; o que exista un historial de records donde el usuario pueda ver el mejor desempeño de cada ejercicio (records personales).
